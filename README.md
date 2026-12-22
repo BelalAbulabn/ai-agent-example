@@ -9,13 +9,13 @@
   <img src="https://img.shields.io/badge/License-MIT-5B6B80" alt="MIT license">
 </p>
 
-<p align="center"><a href="#-بالعربي">بالعربي</a> · <a href="#-english">English</a> · <a href="https://www.instagram.com/bilal.insidetech.ai/">Instagram</a></p>
+<p align="center"><a href="#english">English</a> · <a href="#بالعربي">بالعربي</a> · <a href="https://www.instagram.com/bilal.insidetech.ai/">Instagram</a></p>
 
 ---
 
-## 🇸🇾 بالعربي
-
 <div dir="rtl">
+
+## بالعربي
 
 الشات العادي بيعطيك نص، وإنت بتنسخ وبتلزق. الـ **agent** بيشتغل عنك: بيقرا إيميلاتك، بيشوف الكالندر، بيكتب الرد، وقبل ما يبعت **بيوقف وبيسألك**.
 
@@ -27,7 +27,7 @@
 
 | بالفيديو | بالكود |
 |---|---|
-| 🧠 **المخ** = LLM | `model=` |
+| 🧠 **المخ** = LLM | `model` |
 | 🖐️ **الإيدين** = tools | `read_inbox`، `check_calendar`، `send_email` |
 | 🔁 **بيعيد** = loop | `create_agent` بيعملها لحالو |
 | ✅ **موافقتك** | `HumanInTheLoopMiddleware` |
@@ -65,7 +65,7 @@ MODEL=ollama:qwen3:1.7b python agent.py             # Mac / Linux
 ### كمّل عليه
 
 - ضيف إيميل جديد بـ `INBOX`.
-- ضيف أداة جديدة: أي function بـ Python مع وصف قصير، وحطها بـ `tools=[...]`.
+- ضيف أداة جديدة: أي function بـ Python مع وصف قصير، وحطها بقائمة `tools`.
 
 عندك سؤال؟ افتح Issue هون أو اكتبلي على [إنستغرام](https://www.instagram.com/bilal.insidetech.ai/).
 
@@ -73,7 +73,7 @@ MODEL=ollama:qwen3:1.7b python agent.py             # Mac / Linux
 
 ---
 
-## 🇬🇧 English
+## English
 
 A chatbot gives you text and you do the copy-pasting. An **agent** does the work: it reads your inbox, checks your calendar, writes the reply, and **stops to ask you** before it sends anything. This is the smallest complete example of that idea. The inbox is fake, so nothing is really sent.
 
